@@ -4,3 +4,4 @@ List topics for discussion by the coordination committee
 * **Representative base year** - Which sectors can use a single, representative year and which sectors need actual emissions due to episodic activity patterns?
 * **Pandemic impacts** - For the 2020 NEI, which sectors are most impacted by the pandemic activity patterns, and the extent to which these patterns are actually reflected in the NEI 2020 data. 
 * **Projection inventories** - Which inventory sectors can keep activity constant for future year emissions projections?  
+* **Future OTB controls** - How would options for additional federal rule-based emissions reductions requirements be tested against projections for federal source categories in regional modeling, for ozone and visibility/regional haze planning?
